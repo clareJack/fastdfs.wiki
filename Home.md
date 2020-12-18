@@ -1,5 +1,3 @@
-# Home
-**JaesonCheng edited this page on 8 Jul · 11 revisions**
 ```shell
 环境准备
 使用的系统软件
